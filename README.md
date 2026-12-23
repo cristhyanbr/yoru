@@ -53,4 +53,4 @@ YORU is currently at version Alpha 0.0.3. It is in the early alpha stage, focusi
 
 ## Educational Purpose
 
-YORU was born from a combination of my familiarity with anime and my goal of learning how to code. During its development I've been learning HTML, code structure, HTML semantics, technical English and how devs enviroment works on typival workday.
+YORU was born from a combination of my familiarity with anime and my goal of learning how to code. During its development I've been learning HTML, code structure, HTML semantics, technical English and how developers work on typical workday.
