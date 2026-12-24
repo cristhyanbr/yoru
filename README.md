@@ -49,7 +49,7 @@ No additional dependencies or configuration are required.
 
 ## Development Status
 
-YORU is currently at version Alpha 0.0.3. It is in the early alpha stage, focusing mainly on the structure and content. The next version ( Alpha 0.0.4) will prepare YORU for CSS and styling.
+YORU is currently at version Alpha 0.0.4. It is in the early alpha stage, focusing mainly on the structure and content. The next version ( Alpha 0.0.5) will prepare YORU for CSS and styling.
 
 ## Educational Purpose
 
