@@ -1,0 +1,71 @@
+body {
+            background-color: black;
+            color: whitesmoke;
+            font: 20pt Arial;
+            text-align: center;
+            margin: 150px auto;
+            max-width: 1500px;
+            hyphens: auto;
+            padding: 5px;
+
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        .caixa {
+            flex: 1;
+            padding: 5px;
+        }
+
+        .caixa p {
+            text-align: justify;
+            font-size: 14pt;
+            line-height: 1.5;
+        }
+
+        .lista {
+            
+            width: 90%;
+            margin: 40px auto;
+            max-width: 1000px;
+        } 
+
+        .lista summary {
+            font-weight: bold;
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .lista ul {
+            padding-left: 5vw;
+            text-align: justify;
+        }
+        
+        .lista ol {
+            padding-left: 5vw;
+            text-align: justify;
+            
+        }
+
+        .lista li {
+            
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        mark {
+            background-color: red;
+        }
+        a {
+            
+            color: rgb(255, 0, 0);
+        }
+        .cover {
+            padding: 5px
+        }
+        
