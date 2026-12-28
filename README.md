@@ -11,6 +11,7 @@ YORU is an HTML web app being developed as an educational project specifically d
 - Expandable season sections with episode lists.
 - Static current episode and watching status.
 - Direct links to the official anime pages on Netflix.
+- All anime pages share the same style.css file.
 
 ## Technologies and Tools
 
