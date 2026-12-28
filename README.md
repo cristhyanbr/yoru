@@ -7,7 +7,7 @@ YORU is an HTML web app being developed as an educational project specifically d
 ## Current Features
 	
 
-- Anime titles and descriptions, each with its own cover image.
+- Anime titles and descriptions, each with its own cover image and page.
 - Expandable season sections with episode lists.
 - Static current episode and watching status.
 - Direct links to the official anime pages on Netflix.
@@ -15,12 +15,11 @@ YORU is an HTML web app being developed as an educational project specifically d
 ## Technologies and Tools
 
 - HTML5 for web structure and content.
+- CSS3 for web design.
 - Git for version control.
 - GitHub as a remote repository host.
 - Visual Studio Code as a source code editor.
 - Live Server for local development and browser preview.
-
-## Installation
 
 ### Prerequisites
 
@@ -49,8 +48,8 @@ No additional dependencies or configuration are required.
 
 ## Development Status
 
-YORU is currently at version Alpha 0.0.4. It is in the early alpha stage, focusing mainly on the structure and content. The next version ( Alpha 0.0.5) will prepare YORU for CSS and styling.
+YORU is currently at version Alpha 0.0.5. It is in the early alpha stage, focusing mainly on the structure content, and basic design as well. The next version ( Alpha 0.0.6) will improve YORU's styling, structure and add some new content.
 
 ## Educational Purpose
 
-YORU was born from a combination of my familiarity with anime and my goal of learning how to code. During its development I've been learning HTML, code structure, HTML semantics, technical English and how developers work on typical workday.
+YORU was born from a combination of my familiarity with anime and my goal of learning how to code. During its development I've been learning HTML, code structure, HTML semantics, CSS, styling, technical English and how developers work on typical workday.
